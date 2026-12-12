@@ -1,0 +1,76 @@
+{
+  "arxiv": "https://arxiv.org/pdf/2509.14786v1",
+  "pages": 45,
+  "layout_lines": 1824,
+  "ranges_read": [
+    [
+      1,
+      200
+    ],
+    [
+      201,
+      460
+    ],
+    [
+      461,
+      740
+    ],
+    [
+      741,
+      1020
+    ],
+    [
+      1021,
+      1300
+    ],
+    [
+      1301,
+      1570
+    ],
+    [
+      1571,
+      1824
+    ]
+  ],
+  "complete": true,
+  "rendered_pages_inspected": [
+    44
+  ],
+  "notes": "Allsections/references/AppendixA\u2013HreadEOF;Hexplicitlylimitsmultitierstresscoverage. Conferenceversion41pagesidentifiedbutnotfullyread. No experiment/protocol/results yet.",
+  "conference": {
+    "pages": 41,
+    "layout_lines": 2084,
+    "ranges_read": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        450
+      ],
+      [
+        451,
+        760
+      ],
+      [
+        761,
+        1080
+      ],
+      [
+        1081,
+        1390
+      ],
+      [
+        1391,
+        1740
+      ],
+      [
+        1741,
+        2084
+      ]
+    ],
+    "complete": true,
+    "notes": "FullconferenceEOF including K new3.2B/1.5B/MoE/extrapolation checksand7taskevaluations; CPTmovedappendix,notremoved. Sourcecodeacquiredbutnotyetread."
+  }
+}

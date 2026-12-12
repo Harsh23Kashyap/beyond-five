@@ -1,0 +1,46 @@
+{
+  "commit": "2374743eafba8e8687b05e0ba6ed1fc96a0880a6",
+  "full_files": [
+    "LICENSE",
+    "README.md",
+    "experiments/data_efficiency/README.md",
+    "experiments/data_efficiency/extrapolate.py",
+    "experiments/data_efficiency/utils.py"
+  ],
+  "partial_files": {
+    "experiments/data_efficiency/simple_plotting.py": {
+      "ranges": [
+        [
+          1,
+          460
+        ],
+        [
+          531,
+          727
+        ],
+        [
+          3035,
+          3145
+        ]
+      ],
+      "objects_read": [
+        "parse_run",
+        "parse_chinchilla_run",
+        "ScalingLaw",
+        "ReciprocalScalingLaw",
+        "PowerScalingLaw",
+        "ChinchillaScalingLaw",
+        "back_out_data",
+        "construct_best_run_dict",
+        "plot_ensemble_scaling"
+      ],
+      "complete": false
+    }
+  },
+  "acquired_unread": [
+    "experiments/data_efficiency/plotting.py",
+    "experiments/data_efficiency/200m_benchmark_results.json",
+    "experiments/data_efficiency/wd_overfitting_results.json"
+  ],
+  "scope": "Selected fitting/parser/ensemble code only; not full2236file repository or training-pipeline coverage. PublicWandBmetadataacquisitionongoing;no fitting/training executed."
+}
