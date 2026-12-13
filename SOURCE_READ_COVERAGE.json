@@ -21,6 +21,14 @@
         [
           3035,
           3145
+        ],
+        [
+          727,
+          850
+        ],
+        [
+          1356,
+          1430
         ]
       ],
       "objects_read": [
@@ -42,5 +50,5 @@
     "experiments/data_efficiency/200m_benchmark_results.json",
     "experiments/data_efficiency/wd_overfitting_results.json"
   ],
-  "scope": "Selected fitting/parser/ensemble code only; not full2236file repository or training-pipeline coverage. PublicWandBmetadataacquisitionongoing;no fitting/training executed."
+  "scope": "Selected source coverage only. Both public project inventories and 57 selected evaluation histories acquired; no fitting or training executed."
 }

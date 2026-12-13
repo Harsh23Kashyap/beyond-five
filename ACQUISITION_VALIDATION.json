@@ -1,0 +1,9 @@
+{
+  "runs": 57,
+  "families": 9,
+  "exact_history_summary_matches": 52,
+  "maximum_absolute_difference": 4.440892098500626e-16,
+  "all_within_1e_12": true,
+  "input_sha256": "13183671e1aa0bec9ff016ca9c3862678ab51fbb9fdec4edd1cb3358a53cc9d5",
+  "interpretation": "Five differences are decimal serialization precision only. History values remain authoritative. Each selected evaluation run has one returned history row. No fits or training have run."
+}

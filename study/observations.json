@@ -1,0 +1,458 @@
+[
+  {
+    "family": "150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80",
+    "members": 1,
+    "loss": 3.749037981033325,
+    "run": "ppl-eval-ensemble-1x-150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80",
+    "members": 2,
+    "loss": 3.6343610286712646,
+    "run": "ppl-eval-ensemble-2x-150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80",
+    "members": 3,
+    "loss": 3.5954110622406006,
+    "run": "ppl-eval-ensemble-3x-150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80",
+    "members": 4,
+    "loss": 3.5762064456939697,
+    "run": "ppl-eval-ensemble-4x-150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80",
+    "members": 5,
+    "loss": 3.5652313232421875,
+    "run": "ppl-eval-ensemble-5x-150m4k-209Mx16-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40",
+    "members": 1,
+    "loss": 3.8172507286071777,
+    "run": "ppl-eval-ensemble-1x-150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40",
+    "members": 2,
+    "loss": 3.649585247039795,
+    "run": "ppl-eval-ensemble-2x-150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40",
+    "members": 3,
+    "loss": 3.5963785648345947,
+    "run": "ppl-eval-ensemble-3x-150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40-see",
+    "history_file": "batch-00.json",
+    "history_sha256": "4491fe4afd8dd5fdba68d14358a75a7b047f32b977e39d900406e335de4932d7"
+  },
+  {
+    "family": "150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40",
+    "members": 4,
+    "loss": 3.5691916942596436,
+    "run": "ppl-eval-ensemble-4x-150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40",
+    "members": 5,
+    "loss": 3.5537145137786865,
+    "run": "ppl-eval-ensemble-5x-150m4k-209Mx32-dclm-cos-lr0.0030-wd0.40-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 1,
+    "loss": 4.055290699005127,
+    "run": "ppl-eval-ensemble-1x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 2,
+    "loss": 3.60321044921875,
+    "run": "ppl-eval-ensemble-2x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 3,
+    "loss": 3.4755911827087402,
+    "run": "ppl-eval-ensemble-3x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 4,
+    "loss": 3.4099228382110596,
+    "run": "ppl-eval-ensemble-4x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 5,
+    "loss": 3.361565351486206,
+    "run": "ppl-eval-ensemble-5x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20",
+    "members": 1,
+    "loss": 3.6961658000946045,
+    "run": "ppl-eval-ensemble-1x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20-see",
+    "history_file": "batch-01.json",
+    "history_sha256": "eea2afdba240ddaeb5c67bfb70dcd840a9b222acb6a8bea5d6c233cb0d6813e5"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20",
+    "members": 2,
+    "loss": 3.4218826293945312,
+    "run": "ppl-eval-ensemble-2x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20-see",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20",
+    "members": 3,
+    "loss": 3.3403897285461426,
+    "run": "ppl-eval-ensemble-3x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20-see",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20",
+    "members": 4,
+    "loss": 3.2958269119262695,
+    "run": "ppl-eval-ensemble-4x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20-see",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20",
+    "members": 5,
+    "loss": 3.266421318054199,
+    "run": "ppl-eval-ensemble-5x-1_4b4k-209Mx16-dclm-cos-lr0.0010-wd3.20-see",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 1,
+    "loss": 3.4557723999023438,
+    "run": "ppl-eval-ensemble-1x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 2,
+    "loss": 3.3491857051849365,
+    "run": "ppl-eval-ensemble-2x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 3,
+    "loss": 3.311760425567627,
+    "run": "ppl-eval-ensemble-3x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 4,
+    "loss": 3.2955269813537598,
+    "run": "ppl-eval-ensemble-4x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-02.json",
+    "history_sha256": "6e33ace2d90bd8875d1a0c649ee5ae0c485b756f6b6ccb275f04f494c8a1fd87"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 5,
+    "loss": 3.2885656356811523,
+    "run": "ppl-eval-ensemble-5x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 6,
+    "loss": 3.2780301570892334,
+    "run": "ppl-eval-ensemble-6x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 7,
+    "loss": 3.2766973972320557,
+    "run": "ppl-eval-ensemble-7x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 8,
+    "loss": 3.2719550132751465,
+    "run": "ppl-eval-ensemble-8x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 9,
+    "loss": 3.267913341522217,
+    "run": "ppl-eval-ensemble-9x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 10,
+    "loss": 3.2641055583953857,
+    "run": "ppl-eval-ensemble-10x-1_4b4k-209Mx8-dclm-cos-lr0.0010-wd3.20-see",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 1,
+    "loss": 3.5873351097106934,
+    "run": "ppl-eval-ensemble-1x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 3,
+    "loss": 3.419280767440796,
+    "run": "ppl-eval-ensemble-3x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-03.json",
+    "history_sha256": "92ffd0c7d27957afa17ea1b0a6dc13ff99491da26910b27960dbee63375d1fc1"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 4,
+    "loss": 3.3956503868103027,
+    "run": "ppl-eval-ensemble-4x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 5,
+    "loss": 3.3836796283721924,
+    "run": "ppl-eval-ensemble-5x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 6,
+    "loss": 3.374675989151001,
+    "run": "ppl-eval-ensemble-6x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 7,
+    "loss": 3.3702425956726074,
+    "run": "ppl-eval-ensemble-7x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 8,
+    "loss": 3.366562843322754,
+    "run": "ppl-eval-ensemble-8x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 9,
+    "loss": 3.3625500202178955,
+    "run": "ppl-eval-ensemble-9x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-see",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60",
+    "members": 10,
+    "loss": 3.360360622406006,
+    "run": "ppl-eval-ensemble-10x-300m4k-209Mx16-dclm-cos-lr0.0030-wd1.60-se",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 1,
+    "loss": 3.709981679916382,
+    "run": "ppl-eval-ensemble-1x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-04.json",
+    "history_sha256": "a5549b3c1647b7c73c99d081dcc9c6eefe4f42ace766fe8e751ebe2ddc721752"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 2,
+    "loss": 3.484926462173462,
+    "run": "ppl-eval-ensemble-2x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 3,
+    "loss": 3.4123189449310303,
+    "run": "ppl-eval-ensemble-3x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 4,
+    "loss": 3.375819206237793,
+    "run": "ppl-eval-ensemble-4x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 5,
+    "loss": 3.354546070098877,
+    "run": "ppl-eval-ensemble-5x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 6,
+    "loss": 3.340012550354004,
+    "run": "ppl-eval-ensemble-6x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 7,
+    "loss": 3.3295087814331055,
+    "run": "ppl-eval-ensemble-7x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80",
+    "members": 8,
+    "loss": 3.322101593017578,
+    "run": "ppl-eval-ensemble-8x-300m4k-209Mx32-dclm-cos-lr0.0030-wd0.80-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 1,
+    "loss": 3.7902679443359375,
+    "run": "ppl-eval-ensemble-1x-600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-05.json",
+    "history_sha256": "a598fb9c9f374fa1288272aaa34498c0fbc1d790b42e248688cbfb70d661877f"
+  },
+  {
+    "family": "600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 2,
+    "loss": 3.4904255867004395,
+    "run": "ppl-eval-ensemble-2x-600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 3,
+    "loss": 3.3930952548980713,
+    "run": "ppl-eval-ensemble-3x-600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 4,
+    "loss": 3.3460726737976074,
+    "run": "ppl-eval-ensemble-4x-600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60",
+    "members": 5,
+    "loss": 3.3179125785827637,
+    "run": "ppl-eval-ensemble-5x-600m4k-209Mx16-dclm-cos-lr0.0010-wd1.60-see",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 1,
+    "loss": 3.5055811405181885,
+    "run": "ppl-eval-ensemble-1x-600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 2,
+    "loss": 3.4012041091918945,
+    "run": "ppl-eval-ensemble-2x-600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 3,
+    "loss": 3.365373373031616,
+    "run": "ppl-eval-ensemble-3x-600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 4,
+    "loss": 3.3477978706359863,
+    "run": "ppl-eval-ensemble-4x-600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-06.json",
+    "history_sha256": "0d8ba5f20b02d9584791611e76186f14a2d3efb5581cc5a90cb65a53781dad91"
+  },
+  {
+    "family": "600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20",
+    "members": 5,
+    "loss": 3.3390300273895264,
+    "run": "ppl-eval-ensemble-5x-600m4k-209Mx8-dclm-cos-lr0.0010-wd3.20-seed",
+    "history_file": "batch-07.json",
+    "history_sha256": "d7cb9f73baaa314d1d7e8f8f8f6bd8bb0b83aa2f0e7b4902fc9202da88aaa288"
+  }
+]
