@@ -1,0 +1,11 @@
+{
+  "PROTOCOL.md": "9d633d2f723078485d9553ac5eb70d7db72b51f3586fcb46353bfb64d14f26ab",
+  "ACQUISITION_VALIDATION.json": "320f5422c468e4dbc11f963a62269e23db421a4c9e4c5c9a8c84397e58de5929",
+  "requirements.lock": "a328fd1cf5402fff8e0c87457272ce115b5d520c34a563236609c7b586729435",
+  "study/observations.json": "13183671e1aa0bec9ff016ca9c3862678ab51fbb9fdec4edd1cb3358a53cc9d5",
+  "study/run.py": "2e855125bc9df0244d4b96ee901ea45023bdea2396e92c50d88f0fe168d804e9",
+  "study/check.py": "bf0c3fc306d6f86e938d9f1d7d98e5b33a1dc72fd762b94084217eca6d335157",
+  "study/results.json": "d1ac8f3c6865baba61c133f171972770208e5130a0033162cb70d6a2a08d4131",
+  "study/summary.json": "db9ea5bd7e45d57824f6d7e2ae9dae83c9b52bf1b9b714b2ae2b7ad352c72186",
+  "FINDINGS.md": "94f2a812d69c2789433eabb4250ad2b91a979e43bc08b244a18b8bb3d290912f"
+}

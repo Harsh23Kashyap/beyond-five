@@ -1,0 +1,16 @@
+{
+  "power": {
+    "eligible_families": 3,
+    "heldout_points": 13,
+    "family_mean_absolute_error": 0.002044928466863756,
+    "fit_failures": 0,
+    "deletion_fit_failures": 0
+  },
+  "reciprocal": {
+    "eligible_families": 3,
+    "heldout_points": 13,
+    "family_mean_absolute_error": 0.0014966659728096804,
+    "fit_failures": 0,
+    "deletion_fit_failures": 0
+  }
+}
