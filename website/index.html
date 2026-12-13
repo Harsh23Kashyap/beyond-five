@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A source-bound audit of ensemble forecasts: 57 public measurements, held-out predictions, and sensitivity to a missing observation."
+    />
+    <title>Beyond Five — Ensemble Forecast Desk</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#desk">Skip to forecast desk</a>
+    <header>
+      <a href="#" class="wordmark">BEYOND FIVE <span>↗</span></a>
+      <nav aria-label="Main">
+        <a href="#desk">Forecast desk</a><a href="#methods">Evidence</a
+        ><a href="https://github.com/Harsh23Kashyap/beyond-five"
+          >Code &amp; records</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="opening">
+        <div>
+          <p class="eyebrow">ENSEMBLE SIZE / EXTRAPOLATION</p>
+          <h1>A good forecast.<br />A fragile infinity?</h1>
+        </div>
+        <div class="intro">
+          <p>
+            Five measurements can draw a convincing curve. What happens when we
+            ask it to predict the next five—or remove one point?
+          </p>
+          <p class="finding">
+            On three configurations with held-out measurements, the simpler
+            reciprocal curve forecasts better on average. Some fitted limits
+            move considerably when one observation is removed.
+          </p>
+          <a class="jump" href="#desk"
+            >Inspect the evidence <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
+      <div class="result-strip">
+        <p><strong>57</strong> public measurements</p>
+        <p><strong>13</strong> held-out points · 3 configurations</p>
+        <p>
+          <strong>0.00150 <span>vs</span> 0.00204</strong> reciprocal / power
+          mean error
+        </p>
+      </div>
+      <section id="desk" aria-labelledby="desk-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / THE REVIEW DESK</p>
+            <h2 id="desk-title">Where does the curve go?</h2>
+          </div>
+          <p>
+            Fit on observed sizes ≤5. Larger observed ensembles stay held out.
+            Removing a point replays a saved sensitivity fit.
+          </p>
+        </div>
+        <div id="load-status" role="status">Loading saved evidence…</div>
+        <button id="retry" hidden>Retry loading evidence</button>
+        <div class="controls">
+          <label
+            >Training configuration<select id="family" disabled></select
+          ></label>
+          <fieldset disabled id="law-control">
+            <legend>Curve</legend>
+            <label
+              ><input type="radio" name="law" value="power" checked />
+              Power</label
+            ><label
+              ><input type="radio" name="law" value="reciprocal" />
+              Reciprocal</label
+            >
+          </fieldset>
+          <label
+            >Remove one fitting observation<select id="deletion" disabled>
+              <option value="none">Keep all observations</option>
+            </select></label
+          >
+        </div>
+        <div class="plot-shell">
+          <div class="plot-top">
+            <p id="plot-caption">Saved ensemble evaluation losses</p>
+            <button id="reveal" disabled>Replay curve</button>
+          </div>
+          <svg
+            id="plot"
+            viewBox="0 0 1000 440"
+            role="img"
+            aria-labelledby="plot-title plot-desc"
+          >
+            <title id="plot-title">Ensemble loss by member count</title>
+            <desc id="plot-desc">Loading. A data table follows the plot.</desc>
+          </svg>
+          <div class="legend">
+            <span><i class="dot observed"></i> Fitting observation</span
+            ><span><i class="dot heldout"></i> Held-out observation</span
+            ><span><i class="line"></i> Fitted curve</span
+            ><span>× Removed point</span>
+          </div>
+        </div>
+        <div class="readout" aria-live="polite" aria-atomic="true">
+          <div>
+            <span>Fitted infinite-size limit</span><strong id="limit">—</strong
+            ><small>Extrapolated; never an observed measurement</small>
+          </div>
+          <div>
+            <span>Prediction at size 10</span><strong id="prediction">—</strong
+            ><small id="error">—</small>
+          </div>
+          <p id="interpretation">
+            Select a configuration to inspect its evidence.
+          </p>
+        </div>
+        <details>
+          <summary>Read every measured and predicted value</summary>
+          <div
+            class="table-wrap"
+            tabindex="0"
+            role="region"
+            aria-label="Ensemble measurements and predictions"
+          >
+            <table>
+              <caption id="table-caption">
+                Selected configuration
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Members</th>
+                  <th scope="col">Observed loss</th>
+                  <th scope="col">Use</th>
+                  <th scope="col">Curve prediction</th>
+                  <th scope="col">Absolute error</th>
+                </tr>
+              </thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+        </details>
+        <div class="review">
+          <label for="notes"
+            >Your review notes <span>Saved only in this browser</span></label
+          ><textarea
+            id="notes"
+            rows="3"
+            maxlength="4000"
+            placeholder="Which observation would you collect next?"
+          ></textarea>
+          <div>
+            <button id="export" disabled>Export this review · JSON</button
+            ><button id="csv" disabled>Download measurements · CSV</button
+            ><button id="clear">Clear notes</button
+            ><span id="note-status" role="status"></span>
+          </div>
+        </div>
+      </section>
+      <section id="methods">
+        <p class="eyebrow">02 / WHAT THIS CHECKS</p>
+        <div class="evidence-grid">
+          <h2>Finite predictions.<br />Honest limits.</h2>
+          <div>
+            <details>
+              <summary>Study and source</summary>
+              <p>
+                This independent reanalysis uses nine published or
+                source-defined 209M-token configurations associated with
+                <a href="https://arxiv.org/abs/2509.14786"
+                  >Pre-training under infinite compute</a
+                >
+                by Kim, Kotha, Liang and Hashimoto. Both the arXiv and ICLR 2026
+                versions were read. The authors already discuss multi-tier
+                sensitivity and test larger-model extrapolation.
+              </p>
+              <p>
+                The additional check here concerns ensemble-size forecasts and
+                deletion sensitivity. It is not new training or a full
+                reproduction.
+                <a
+                  href="https://github.com/Harsh23Kashyap/beyond-five/blob/main/PROTOCOL.md"
+                  >Frozen protocol</a
+                >
+                ·
+                <a
+                  href="https://github.com/Harsh23Kashyap/beyond-five/blob/main/FINDINGS.md"
+                  >Findings and limits</a
+                >
+              </p>
+            </details>
+            <details>
+              <summary>How the comparison works</summary>
+              <p>
+                The power law is A/Kᴮ+C; the reciprocal law is A/K+C. Both use
+                nonnegative parameters and fixed starts. We fit observed K≤5 and
+                evaluate every available K>5. Mean absolute errors are averaged
+                within a configuration first, then across the three eligible
+                configurations.
+              </p>
+              <p>
+                A deletion fit is attempted only when more observations remain
+                than parameters. One 300M configuration lacks K=2; the source
+                plotting code inserts a value, but this audit leaves it missing.
+                Its power-curve deletion controls are therefore unavailable.
+              </p>
+            </details>
+            <details>
+              <summary>What the evidence cannot establish</summary>
+              <p>
+                These configurations are a narrow cohort, not independent
+                samples from all models. Deletion ranges are sensitivity
+                diagnostics, not confidence intervals. The records cannot
+                establish an infinite-compute limit, downstream quality,
+                training uncertainty or runtime savings. The arithmetic checker
+                verifies predictions, splits and errors; it does not
+                independently solve the optimizer.
+              </p>
+              <p>
+                Public histories returned one evaluation row per selected run.
+                Five summary/history differences were only decimal precision;
+                history values remain authoritative. No fabricated points enter
+                the observed data.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Built and investigated by Harsh Kashyap.</p>
+      <p>
+        57 measurements · 9 configurations · saved evidence, not live training
+      </p>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

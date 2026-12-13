@@ -1,0 +1,3 @@
+# Beyond Five
+
+An ensemble forecast review desk. Ink-blue plotting surface with warm paper surroundings, amber held-out measurements, cyan fitted predictions. Large editorial serif headline; compact sans-serif controls. One main plot rather than a card grid. Controls: nine named configurations, two laws, observed-point deletion. All controls operate on saved fits; no browser fitting or hidden outcome optimization. A horizontal data table provides an equivalent nonvisual representation. Notes persist locally and export with the selected source evidence. Finite reveal animation only, reduced-motion support, no looping decoration. Failure disables controls and offers Retry. Disclosure order: useful question/result, desk, source/methods, limitations.
